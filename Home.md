@@ -16,4 +16,7 @@ La herencia dentro de la programación orientada a objetos la podemos comparar c
 
 Como su nombre lo indica el polimorfismo es una cualidad de tener distintas formas, pero dentro de la programación orientada a objetos podemos entenderla como objetos de clases distintas que poseen una base común, algo que nos permite el polimorfismo es utilizar objetos de una manera genérica, pero que de forma interna se comporten según algo especifico, y gracias a esto podemos lograr que las clases y los objetos puedan actuar de forma mas independiente.
 
+
+Cuadro Sinóptico
+![](https://github.com/ProgOrientadaObjetos-P-AA2022/talle01-DavidCarrion666/blob/main/Cuadro.PNG)
  
